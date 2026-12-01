@@ -39,8 +39,9 @@
 <h2 align="center">📝 Articles</h2>
 
 <table align="center">
-<tr><th>Article</th><th>Status</th></tr>
-<tr><td>✍️ Title to be decided</td><td>⏳ In preparation</td></tr>
+<tr>
+<td align="center" width="100%" valign="top"><img src="articles/cooking/cook.gif" width="320" alt="Cooking" /><br/><br/><b>Title to be decided</b><br/><sub>A first article, in preparation.</sub><br/><br/><sub>✍️ Article • In preparation</sub></td>
+</tr>
 </table>
 
 <h2 align="center">🧪 Projects in progress</h2>
