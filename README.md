@@ -8,14 +8,21 @@
 
 ---
 
-## Ce que je cherche
+## Si un chercheur veut de moi en recherche, je suis là.
+
+<div align="center">
+
+<img src="image.gif" width="320" alt="Shrek qui regarde, en attendant" />
+
+</div>
 
 Je vise des postes d'architecte de solutions IA, de chef de programme technique IA et de recherche appliquée, ainsi qu'un doctorat en IA.
 
-## Formation et expérience
+## Parcours
 
 - Master 2 Systèmes d'information, Université Paris Dauphine-PSL
 - Stage Recherche et Innovation chez Devoteam
+- Co-fondateur et directeur de HARI Eat, plateforme restauration-tech (marketplace et analytics)
 
 ## Projets en préparation
 
