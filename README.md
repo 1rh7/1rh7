@@ -32,7 +32,7 @@
 <tr>
 <td align="center" width="33%"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><sub>Built HARI Eat, a restaurant-tech platform, with zero funding and a lot of imagination.</sub></td>
 <td align="center" width="33%"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><sub>Building an AI model from scratch, end to end, focused on astronomy (ASTRA project).</sub></td>
-<td align="center" width="33%"><img src="achievements/champagne/image.gif" width="200" alt="Champagne" /><br/><sub>Joined a large French IT services company as a Project Manager, then moved quickly to internal research projects based on my skills.</sub></td>
+<td align="center" width="33%"><img src="achievements/champagne/champagne.gif" width="200" alt="Champagne" /><br/><sub>Joined a large French IT services company as a Project Manager, then moved quickly to internal research projects based on my skills.</sub></td>
 </tr>
 </table>
 
