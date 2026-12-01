@@ -12,13 +12,9 @@
 
 ---
 
-## Si un chercheur veut de moi en recherche, je suis là.
+## Je suis actuellement en recherche d'un poste de recherche
 
-<div align="center">
-
-<img src="image.gif" width="320" alt="Shrek qui regarde, en attendant" />
-
-</div>
+<img src="image.gif" width="110" alt="Shrek qui regarde" />
 
 Je vise des postes d'architecte de solutions IA, de chef de programme technique IA et de recherche appliquée, ainsi qu'un doctorat en IA.
 
