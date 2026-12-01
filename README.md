@@ -48,7 +48,7 @@
 
 <table align="center">
 <tr>
-<td align="center" width="33%" valign="top"><h3>01</h3><img src="logos/hari.png" width="72" alt="[object Object]" /><br/><br/><b>HARI</b><br/><sub>Product work, shipping now</sub><br/><br/><sub>🔧 In progress</sub></td>
+<td align="center" width="33%" valign="top"><h3>01</h3><img src="logos/hari.png" width="72" alt="[object Object]" /><br/><br/><b>HARI</b><br/><sub>Product work</sub><br/><br/><sub>🔧 In progress</sub></td>
 <td align="center" width="33%" valign="top"><h3>02</h3><img src="logos/astra.png" width="72" alt="[object Object]" /><br/><br/><b>ASTRA</b><br/><sub>Year 1: physics and maths</sub><br/><br/><sub>🔧 In progress</sub></td>
 <td align="center" width="33%" valign="top"><h3>03</h3><img src="logos/astra.png" width="72" alt="ASTRA logo" /><br/><br/><b>RAG, Rust + Python</b><br/><sub>Part of ASTRA</sub><br/><br/><sub>🔧 In progress</sub></td>
 </tr>
