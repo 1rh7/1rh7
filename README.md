@@ -63,12 +63,20 @@
 
 <h2 align="center">🤝 Let's talk</h2>
 
-<p align="center">Open to any proposal: research, collaboration, or a role on an applied AI team.<br/>Feel free to reach out.</p>
+<table align="center">
+<tr>
+<td align="left" width="50%" valign="middle">
+
+<p>Open to any proposal: research, collaboration, or a role on an applied AI team.<br/>Feel free to reach out.</p>
 
 <p align="center">
-<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="64" alt="LinkedIn" /><br/><sub><b>Connect on LinkedIn</b></sub></a>
+<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="56" alt="LinkedIn" /></a><br/>
+<sub><a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><b>Connect on LinkedIn</b></a></sub>
 </p>
 
-<p align="center"><sub>Full experience, education and skills are on my CV, available on request.</sub></p>
+<p><sub>Full experience, education and skills are on my CV, available on request.</sub></p>
 
-<p align="center"><img src="logos/outro.gif" width="240" alt="" /></p>
+</td>
+<td align="center" width="50%" valign="middle"><img src="logos/outro.gif" width="300" alt="" /></td>
+</tr>
+</table>
