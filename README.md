@@ -2,11 +2,11 @@
 
 <h1>Ryad Hamzaoui</h1>
 
-<h3>Architecture de solutions IA · Chef de programme technique IA · Recherche appliquée</h3>
+<h3>AI Solutions Architect · Technical Program Manager, AI · Applied Research</h3>
 
-<img src="image.gif" width="300" alt="Shrek qui regarde, en attendant" />
+<img src="image.gif" width="300" alt="Shrek looking on" />
 
-<p><b>Actuellement en recherche d'un poste de recherche.</b></p>
+<p><b>Currently looking for an applied research position.</b></p>
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -14,6 +14,9 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
@@ -21,28 +24,47 @@
 
 ---
 
-## Parcours
+## Achievements
 
-- **Master 2 Systèmes d'information**, Université Paris Dauphine-PSL *(en cours)*
-- **Stage Recherche et Innovation**, Devoteam *(en cours)*
-- **Co-fondateur et directeur**, HARI Eat, plateforme restauration-tech
+- Built HARI Eat, a restaurant-tech platform, with zero funding and a lot of imagination.
+- Building an AI model from scratch, end to end, focused on astronomy (ASTRA project).
+- Joined a large French IT services company as a Project Manager, then moved quickly to internal research projects based on my skills.
 
-## Projets en préparation
+## Articles
 
-| # | Projet | Statut |
-|---|---|---|
-| 01 | Fine-tuner un petit modèle de langage, comparé aux grands modèles | En préparation |
-| 02 | Un agent qui apprend à jouer à un jeu original (apprentissage par renforcement) | En préparation |
-| 03 | Un jeu d'enquête dont les personnages sont joués par un modèle local | En préparation |
-| 04 | RAG sur le règlement européen sur l'IA, avec vérification des citations | En préparation |
-| 05 | Un orchestrateur qui délègue à de petits modèles | En préparation |
+| Article | Status |
+|---|---|
+| Title to be decided | In preparation |
 
-Chaque projet aura son dépôt, des résultats mesurés et une section Limites. Aucun résultat n'est publié pour l'instant.
+## Projects in progress
 
-## Activité
+| # | Project | Status |
+|:---:|---|---|
+| 01 | Fine-tuning a small language model and comparing it with larger models | In preparation |
+| 02 | An agent that learns to play an original game (reinforcement learning) | In preparation |
+| 03 | A detective game whose characters are played by a local model | In preparation |
+| 04 | RAG over the EU AI Act, with automatic citation checks | In preparation |
+| 05 | An orchestrator that delegates tasks to small models | In preparation |
 
-**3 107** contributions sur les 12 derniers mois.
+Each project will get its own repository, measured results and a Limitations section. No results are published yet.
+
+## Experience
+
+- **Research & Innovation Intern**, Devoteam *(in progress)*
+- **Co-founder & Director**, HARI Eat, a restaurant-tech platform
+
+## Education
+
+- **Master's degree (M2) in Information Systems**, Université Paris Dauphine-PSL *(in progress)*
+
+## Skills
+
+Python, SQL, TypeScript, React, PHP, HTML, LaTeX, Ollama, RAG, prompt engineering, automation.
+
+## GitHub activity
+
+**3,107** contributions in the last 12 months.
 
 ## Contact
 
-Coordonnées et CV : *à compléter*
+Resume and contact details available on request.
