@@ -40,7 +40,7 @@
 
 <table align="center">
 <tr>
-<td align="center" width="100%" valign="top"><img src="articles/cooking/cook.gif" width="320" alt="Cooking" /><br/><br/><b>Title to be decided</b><br/><sub>A first article, in preparation.</sub><br/><br/><sub>✍️ Article • In preparation</sub></td>
+<td align="center" width="100%" valign="top"><img src="articles/cooking/cook.gif" width="320" alt="Cooking" /><br/><br/><b>In preparation</b><br/><sub>Hoping it will be a research article.</sub><br/><br/><sub>✍️ Article</sub></td>
 </tr>
 </table>
 
