@@ -30,8 +30,8 @@
 
 <table align="center">
 <tr>
-<td align="center" width="33%" valign="top"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><br/><b>Founder of HARI</b><br/><sub>Built with zero funding and a lot of imagination, incubated at Paris Dauphine-PSL.</sub><br/><br/><sub>🚀 Startup • PSL Pépite</sub></td>
-<td align="center" width="33%" valign="top"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><br/><b>Building an AI model from scratch</b><br/><sub>An end-to-end model focused on astronomy, the ASTRA project.</sub><br/><br/><sub>🔭 Research • ASTRA</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><br/><b><img src="logos/hari.png" width="18" alt="HARI logo" /> Founder of HARI</b><br/><sub>Built with zero funding and a lot of imagination, incubated at Paris Dauphine-PSL.</sub><br/><br/><sub>🚀 Startup • PSL Pépite</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><br/><b>Building an AI model from scratch</b><br/><sub>An end-to-end model focused on astronomy, the ASTRA project.</sub><br/><br/><sub><img src="logos/astra.png" width="14" alt="ASTRA logo" /> Research • ASTRA</sub></td>
 <td align="center" width="33%" valign="top"><img src="achievements/champagne/champagne.gif" width="200" alt="Champagne" /><br/><br/><b>Project Manager in IT services</b><br/><sub>Moved quickly to internal research projects based on my skills.</sub><br/><br/><sub>🏢 Experience • ESN</sub></td>
 </tr>
 </table>
@@ -48,8 +48,8 @@
 
 <table align="center">
 <tr><th>#</th><th>Project</th><th>Status</th></tr>
-<tr><td align="center">01</td><td>HARI, product work</td><td>🔧 In progress</td></tr>
-<tr><td align="center">02</td><td>ASTRA, year 1 coursework: physics and mathematics</td><td>🔧 In progress</td></tr>
+<tr><td align="center">01</td><td><img src="logos/hari.png" width="18" alt="HARI logo" /> HARI, product work</td><td>🔧 In progress</td></tr>
+<tr><td align="center">02</td><td><img src="logos/astra.png" width="14" alt="ASTRA logo" /> ASTRA, year 1 coursework: physics and mathematics</td><td>🔧 In progress</td></tr>
 <tr><td align="center">03</td><td>RAG in Rust and Python</td><td>🔧 In progress</td></tr>
 <tr><td align="center">04</td><td>To be announced</td><td>⏳ Planned</td></tr>
 <tr><td align="center">05</td><td>To be announced</td><td>⏳ Planned</td></tr>
