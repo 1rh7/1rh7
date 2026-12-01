@@ -66,7 +66,7 @@
 <p align="center">Open to any proposal: research, collaboration, or a role on an applied AI team.<br/>Feel free to reach out.</p>
 
 <p align="center">
-<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="64" alt="LinkedIn" /><br/><sub><b>Connect on LinkedIn</b></sub></a>
 </p>
 
 <p align="center"><sub>Full experience, education and skills are on my CV, available on request.</sub></p>
