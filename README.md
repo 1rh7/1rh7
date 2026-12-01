@@ -26,51 +26,53 @@
 
 ---
 
-## Achievements
+<h2 align="center">🏆 Achievements</h2>
 
-<table>
+<table align="center">
 <tr>
-<td align="center" width="33%"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><sub>Built HARI Eat, a restaurant-tech platform, with zero funding and a lot of imagination.</sub></td>
-<td align="center" width="33%"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><sub>Building an AI model from scratch, end to end, focused on astronomy (ASTRA project).</sub></td>
-<td align="center" width="33%"><img src="achievements/champagne/champagne.gif" width="200" alt="Champagne" /><br/><sub>Joined a large French IT services company as a Project Manager, then moved quickly to internal research projects based on my skills.</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><br/><b>Founder of HARI Eat</b><br/><sub>Built a restaurant-tech platform with zero funding and a lot of imagination.</sub><br/><br/><sub>🚀 Startup • HARI Eat</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><br/><b>Building an AI model from scratch</b><br/><sub>An end-to-end model focused on astronomy (ASTRA project).</sub><br/><br/><sub>🔭 Research project • ASTRA</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/champagne/champagne.gif" width="200" alt="Champagne" /><br/><br/><b>Project Manager at a French IT services company</b><br/><sub>Moved quickly to internal research projects based on my skills.</sub><br/><br/><sub>🏢 Experience • Internal research</sub></td>
 </tr>
 </table>
 
-## Articles
+<h2 align="center">📝 Articles</h2>
 
-| Article | Status |
-|---|---|
-| Title to be decided | In preparation |
+<table align="center">
+<tr><th>Article</th><th>Status</th></tr>
+<tr><td>✍️ Title to be decided</td><td>⏳ In preparation</td></tr>
+</table>
 
-## Projects in progress
+<h2 align="center">🧪 Projects in progress</h2>
 
-| # | Project | Status |
-|:---:|---|---|
-| 01 | Fine-tuning a small language model and comparing it with larger models | In preparation |
-| 02 | An agent that learns to play an original game (reinforcement learning) | In preparation |
-| 03 | A detective game whose characters are played by a local model | In preparation |
-| 04 | RAG over the EU AI Act, with automatic citation checks | In preparation |
-| 05 | An orchestrator that delegates tasks to small models | In preparation |
+<table align="center">
+<tr><th>#</th><th>Project</th><th>Status</th></tr>
+<tr><td align="center">01</td><td>Fine-tuning a small language model and comparing it with larger models</td><td>⏳ In preparation</td></tr>
+<tr><td align="center">02</td><td>An agent that learns to play an original game (reinforcement learning)</td><td>⏳ In preparation</td></tr>
+<tr><td align="center">03</td><td>A detective game whose characters are played by a local model</td><td>⏳ In preparation</td></tr>
+<tr><td align="center">04</td><td>RAG over the EU AI Act, with automatic citation checks</td><td>⏳ In preparation</td></tr>
+<tr><td align="center">05</td><td>An orchestrator that delegates tasks to small models</td><td>⏳ In preparation</td></tr>
+</table>
 
-Each project will get its own repository, measured results and a Limitations section. No results are published yet.
+---
 
-## Experience
+<h2 align="center">💼 Experience</h2>
 
 - **Research & Innovation Intern**, Devoteam *(in progress)*
 - **Co-founder & Director**, HARI Eat, a restaurant-tech platform
 
-## Education
+<h2 align="center">🎓 Education</h2>
 
 - **Master's degree (M2) in Information Systems**, Université Paris Dauphine-PSL *(in progress)*
 
-## Skills
+<h2 align="center">🛠️ Skills</h2>
 
 Python, SQL, R, Rust, TypeScript, React, PHP, HTML, LaTeX, Ollama, RAG, prompt engineering, automation.
 
-## GitHub activity
+<h2 align="center">📊 GitHub activity</h2>
 
 **3,107** contributions in the last 12 months.
 
-## Contact
+<h2 align="center">📬 Contact</h2>
 
 Resume and contact details available on request.
