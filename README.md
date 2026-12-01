@@ -18,6 +18,8 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
 </p>
 
 </div>
@@ -59,7 +61,7 @@ Each project will get its own repository, measured results and a Limitations sec
 
 ## Skills
 
-Python, SQL, TypeScript, React, PHP, HTML, LaTeX, Ollama, RAG, prompt engineering, automation.
+Python, SQL, R, Rust, TypeScript, React, PHP, HTML, LaTeX, Ollama, RAG, prompt engineering, automation.
 
 ## GitHub activity
 
