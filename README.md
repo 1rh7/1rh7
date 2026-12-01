@@ -31,8 +31,8 @@
 <table align="center">
 <tr>
 <td align="center" width="33%" valign="top"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><br/><b>Founder of HARI Eat</b><br/><sub>Built a restaurant-tech platform with zero funding and a lot of imagination.</sub><br/><br/><sub>🚀 Startup • HARI Eat</sub></td>
-<td align="center" width="33%" valign="top"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><br/><b>Building an AI model from scratch</b><br/><sub>An end-to-end model focused on astronomy (ASTRA project).</sub><br/><br/><sub>🔭 Research project • ASTRA</sub></td>
-<td align="center" width="33%" valign="top"><img src="achievements/champagne/champagne.gif" width="200" alt="Champagne" /><br/><br/><b>Project Manager at a French IT services company</b><br/><sub>Moved quickly to internal research projects based on my skills.</sub><br/><br/><sub>🏢 Experience • Internal research</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><br/><b>Building an AI model from scratch</b><br/><sub>An end-to-end model focused on astronomy, the ASTRA project.</sub><br/><br/><sub>🔭 Research • ASTRA</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/champagne/champagne.gif" width="200" alt="Champagne" /><br/><br/><b>Project Manager in IT services</b><br/><sub>Moved quickly to internal research projects based on my skills.</sub><br/><br/><sub>🏢 Experience • ESN</sub></td>
 </tr>
 </table>
 
