@@ -67,16 +67,18 @@
 <tr>
 <td align="left" width="50%" valign="middle">
 
-<p>Open to any proposal: research, collaboration, or a role on an applied AI team.<br/>Feel free to reach out.</p>
+<h3>Open to any proposal</h3>
 
-<p align="center">
-<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="56" alt="LinkedIn" /></a><br/>
-<sub><a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><b>Connect on LinkedIn</b></a></sub>
+<p>Research, collaboration, or a role on an applied AI team.<br/>Feel free to reach out.</p>
+
+<p>
+<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="36" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><b>Connect on LinkedIn</b></a>
 </p>
 
-<p><sub>Full experience, education and skills are on my CV, available on request.</sub></p>
+<p><sub>For applications, my full experience, education and skills are on my CV, available on request.</sub></p>
 
 </td>
+
 <td align="center" width="50%" valign="middle"><img src="logos/outro.gif" width="300" alt="" /></td>
 </tr>
 </table>
