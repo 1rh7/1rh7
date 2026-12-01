@@ -1,42 +1,43 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ryad%20Hamzaoui&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=IA%20%C2%B7%20donn%C3%A9es%20%C2%B7%20recherche%20appliqu%C3%A9e&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="En-tête" />
+<h1>Ryad Hamzaoui</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=800&lines=Architecte+de+solutions+IA;Chef+de+programme+technique+IA;Recherche+appliqu%C3%A9e+en+IA;Master+2+SI+%C2%B7+Paris+Dauphine-PSL" alt="Présentation animée" />
+<h3>Architecture de solutions IA · Chef de programme technique IA · Recherche appliquée</h3>
+
+<img src="image.gif" width="300" alt="Shrek qui regarde, en attendant" />
+
+<p><b>Actuellement en recherche d'un poste de recherche.</b></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 </div>
 
-<p align="center">
-  <a href="https://1rh7.github.io/"><img src="https://img.shields.io/badge/COCKPIT-ouvrir-00f0ff?style=for-the-badge&labelColor=07070d" alt="Ouvrir le cockpit" /></a>
-</p>
-
 ---
-
-## Je suis actuellement en recherche d'un poste de recherche
-
-<img src="image.gif" width="110" alt="Shrek qui regarde" />
-
-Je vise des postes d'architecte de solutions IA, de chef de programme technique IA et de recherche appliquée, ainsi qu'un doctorat en IA.
 
 ## Parcours
 
-- Master 2 Systèmes d'information, Université Paris Dauphine-PSL
-- Stage Recherche et Innovation chez Devoteam
-- Co-fondateur et directeur de HARI Eat, plateforme restauration-tech (marketplace et analytics)
+- **Master 2 Systèmes d'information**, Université Paris Dauphine-PSL *(en cours)*
+- **Stage Recherche et Innovation**, Devoteam *(en cours)*
+- **Co-fondateur et directeur**, HARI Eat, plateforme restauration-tech
 
 ## Projets en préparation
 
-1. Fine-tuner un petit modèle de langage et le comparer aux grands modèles
-2. Un agent qui apprend à jouer à un jeu original (apprentissage par renforcement)
-3. Un jeu d'enquête dont les personnages sont joués par un modèle local
-4. Un RAG sur le règlement européen sur l'IA, avec vérification des citations
-5. Un orchestrateur : un grand modèle qui délègue à de petits modèles
+| # | Projet | Statut |
+|---|---|---|
+| 01 | Fine-tuner un petit modèle de langage, comparé aux grands modèles | En préparation |
+| 02 | Un agent qui apprend à jouer à un jeu original (apprentissage par renforcement) | En préparation |
+| 03 | Un jeu d'enquête dont les personnages sont joués par un modèle local | En préparation |
+| 04 | RAG sur le règlement européen sur l'IA, avec vérification des citations | En préparation |
+| 05 | Un orchestrateur qui délègue à de petits modèles | En préparation |
 
-Chaque projet aura son README avec des résultats mesurés, la commande pour les reproduire et une section Limites. Aucun résultat n'est publié pour l'instant.
-
-## Stack
-
-Python · SQL · TypeScript / React · RAG · API d'IA · Ollama · prompt engineering · automatisation
+Chaque projet aura son dépôt, des résultats mesurés et une section Limites. Aucun résultat n'est publié pour l'instant.
 
 ## Activité
 
@@ -44,4 +45,4 @@ Python · SQL · TypeScript / React · RAG · API d'IA · Ollama · prompt engin
 
 ## Contact
 
-Mes coordonnées sont sur mon CV.
+Coordonnées et CV : *à compléter*
