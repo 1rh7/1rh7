@@ -47,13 +47,16 @@
 <h2 align="center">🧪 Projects in progress</h2>
 
 <table align="center">
-<tr><th>#</th><th>Project</th><th>Status</th></tr>
-<tr><td align="center">01</td><td><img src="logos/hari.png" width="18" alt="HARI logo" /> HARI, product work</td><td>🔧 In progress</td></tr>
-<tr><td align="center">02</td><td><img src="logos/astra.png" width="14" alt="ASTRA logo" /> ASTRA, year 1 coursework: physics and mathematics</td><td>🔧 In progress</td></tr>
-<tr><td align="center">03</td><td>RAG in Rust and Python</td><td>🔧 In progress</td></tr>
-<tr><td align="center">04</td><td>To be announced</td><td>⏳ Planned</td></tr>
-<tr><td align="center">05</td><td>To be announced</td><td>⏳ Planned</td></tr>
-<tr><td align="center">06</td><td>To be announced</td><td>⏳ Planned</td></tr>
+<tr>
+<td align="center" width="33%" valign="top"><h3>01</h3><img src="logos/hari.png" width="72" alt="[object Object]" /><br/><br/><b>HARI</b><br/><sub>Product work, shipping now</sub><br/><br/><sub>🔧 In progress</sub></td>
+<td align="center" width="33%" valign="top"><h3>02</h3><img src="logos/astra.png" width="72" alt="[object Object]" /><br/><br/><b>ASTRA</b><br/><sub>Year 1 coursework: physics and mathematics</sub><br/><br/><sub>🔧 In progress</sub></td>
+<td align="center" width="33%" valign="top"><h3>03</h3><h1>🧠</h1><br/><b>RAG in Rust and Python</b><br/><sub>Retrieval-augmented generation</sub><br/><br/><sub>🔧 In progress</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><h3>04</h3><h1>❔</h1><br/><b>To be announced</b><br/><sub>New project, coming soon</sub><br/><br/><sub>⏳ Planned</sub></td>
+<td align="center" width="33%" valign="top"><h3>05</h3><h1>❔</h1><br/><b>To be announced</b><br/><sub>New project, coming soon</sub><br/><br/><sub>⏳ Planned</sub></td>
+<td align="center" width="33%" valign="top"><h3>06</h3><h1>❔</h1><br/><b>To be announced</b><br/><sub>New project, coming soon</sub><br/><br/><sub>⏳ Planned</sub></td>
+</tr>
 </table>
 
 ---
