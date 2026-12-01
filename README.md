@@ -70,3 +70,5 @@
 </p>
 
 <p align="center"><sub>Full experience, education and skills are on my CV, available on request.</sub></p>
+
+<p align="center"><img src="logos/outro.gif" width="240" alt="" /></p>
