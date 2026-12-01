@@ -30,7 +30,7 @@
 
 <table align="center">
 <tr>
-<td align="center" width="33%" valign="top"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><br/><b>Founder of HARI</b><br/><sub>Incubated at Université Paris Dauphine-PSL, followed by PSL Pépite.</sub><br/><br/><sub>🚀 Startup • HARI</sub></td>
+<td align="center" width="33%" valign="top"><img src="achievements/monkey/image.gif" width="200" alt="Monkey Boy" /><br/><br/><b>Founder of HARI</b><br/><sub>Built with zero funding and a lot of imagination, incubated at Paris Dauphine-PSL.</sub><br/><br/><sub>🚀 Startup • PSL Pépite</sub></td>
 <td align="center" width="33%" valign="top"><img src="achievements/patrick/image.gif" width="200" alt="Patrick Star" /><br/><br/><b>Building an AI model from scratch</b><br/><sub>An end-to-end model focused on astronomy, the ASTRA project.</sub><br/><br/><sub>🔭 Research • ASTRA</sub></td>
 <td align="center" width="33%" valign="top"><img src="achievements/champagne/champagne.gif" width="200" alt="Champagne" /><br/><br/><b>Project Manager in IT services</b><br/><sub>Moved quickly to internal research projects based on my skills.</sub><br/><br/><sub>🏢 Experience • ESN</sub></td>
 </tr>
