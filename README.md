@@ -48,11 +48,12 @@
 
 <table align="center">
 <tr><th>#</th><th>Project</th><th>Status</th></tr>
-<tr><td align="center">01</td><td>Fine-tuning a small language model and comparing it with larger models</td><td>⏳ In preparation</td></tr>
-<tr><td align="center">02</td><td>An agent that learns to play an original game (reinforcement learning)</td><td>⏳ In preparation</td></tr>
-<tr><td align="center">03</td><td>A detective game whose characters are played by a local model</td><td>⏳ In preparation</td></tr>
-<tr><td align="center">04</td><td>RAG over the EU AI Act, with automatic citation checks</td><td>⏳ In preparation</td></tr>
-<tr><td align="center">05</td><td>An orchestrator that delegates tasks to small models</td><td>⏳ In preparation</td></tr>
+<tr><td align="center">01</td><td>HARI, product work</td><td>🔧 In progress</td></tr>
+<tr><td align="center">02</td><td>ASTRA, year 1 coursework: physics and mathematics</td><td>🔧 In progress</td></tr>
+<tr><td align="center">03</td><td>RAG in Rust and Python</td><td>🔧 In progress</td></tr>
+<tr><td align="center">04</td><td>To be announced</td><td>⏳ Planned</td></tr>
+<tr><td align="center">05</td><td>To be announced</td><td>⏳ Planned</td></tr>
+<tr><td align="center">06</td><td>To be announced</td><td>⏳ Planned</td></tr>
 </table>
 
 ---
