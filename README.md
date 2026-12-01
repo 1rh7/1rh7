@@ -61,23 +61,12 @@
 
 ---
 
-<h2 align="center">💼 Experience</h2>
+<h2 align="center">🤝 Let's talk</h2>
 
-- **Research & Innovation Intern**, Devoteam *(in progress)*
-- **Co-founder & Director**, HARI, a restaurant-tech platform
+<p align="center">Open to any proposal: research, collaboration, or a role on an applied AI team.<br/>Feel free to reach out.</p>
 
-<h2 align="center">🎓 Education</h2>
+<p align="center">
+<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-- **Master's degree (M2) in Information Systems**, Université Paris Dauphine-PSL *(in progress)*
-
-<h2 align="center">🛠️ Skills</h2>
-
-Python, SQL, R, Rust, TypeScript, React, PHP, HTML, LaTeX, Ollama, RAG, prompt engineering, automation.
-
-<h2 align="center">📊 GitHub activity</h2>
-
-**3,107** contributions in the last 12 months.
-
-<h2 align="center">📬 Contact</h2>
-
-Resume and contact details available on request.
+<p align="center"><sub>Full experience, education and skills are on my CV, available on request.</sub></p>
