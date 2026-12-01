@@ -40,13 +40,7 @@ Python · SQL · TypeScript / React · RAG · API d'IA · Ollama · prompt engin
 
 ## Activité
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=1rh7&theme=tokyonight&hide_border=true" alt="Séries de contributions" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=1rh7&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistiques GitHub" />
-
-</div>
+**3 107** contributions sur les 12 derniers mois.
 
 ## Contact
 
