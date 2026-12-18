@@ -27,14 +27,18 @@ When a conversation no longer fits in a small model's memory, what should be kep
 **[Does it know it forgot?](https://github.com/1rh7/knows-it-forgot)** · [live page](https://1rh7.github.io/knows-it-forgot/)<br/>
 When a fact the answer depends on is deleted, does a small model become less sure? The two smallest barely do, and cannot tell that anything is missing. A 4B model can, unless only one fact is missing, which is the usual case.
 
+**[Evicted or unsaid?](https://github.com/1rh7/evicted-or-unsaid)** · [live page](https://1rh7.github.io/evicted-or-unsaid/) · *in progress*<br/>
+When a fact is missing, was it dropped from the context or never said? Three small models mostly answer anyway. A written record of what was dropped adds 1 to 12 points. Combining it with the model's own token probabilities adds 16 to 35 more, but the system then asks too often, and a plain keyword rule still wins on the smallest model. Not finished: the next step is LongMemEval.
+
 </td>
 </tr>
 </table>
 
 <p align="center">
-<a href="https://1rh7.github.io/words-or-sliders/"><img src="https://raw.githubusercontent.com/1rh7/words-or-sliders/main/docs/results.png" width="32%" alt="Words or sliders: error by number of words" /></a>
-<a href="https://1rh7.github.io/context-budget/"><img src="https://raw.githubusercontent.com/1rh7/context-budget/main/docs/models.png" width="32%" alt="Context budget: accuracy of two small models per memory strategy" /></a>
-<a href="https://1rh7.github.io/knows-it-forgot/"><img src="https://raw.githubusercontent.com/1rh7/knows-it-forgot/main/docs/exit.png" width="32%" alt="Does it know it forgot: how often three small models say they cannot tell" /></a>
+<a href="https://1rh7.github.io/words-or-sliders/"><img src="https://raw.githubusercontent.com/1rh7/words-or-sliders/main/docs/results.png" width="24%" alt="Words or sliders: error by number of words" /></a>
+<a href="https://1rh7.github.io/context-budget/"><img src="https://raw.githubusercontent.com/1rh7/context-budget/main/docs/models.png" width="24%" alt="Context budget: accuracy of two small models per memory strategy" /></a>
+<a href="https://1rh7.github.io/knows-it-forgot/"><img src="https://raw.githubusercontent.com/1rh7/knows-it-forgot/main/docs/exit.png" width="24%" alt="Does it know it forgot: how often three small models say they cannot tell" /></a>
+<a href="https://1rh7.github.io/evicted-or-unsaid/"><img src="https://raw.githubusercontent.com/1rh7/evicted-or-unsaid/main/docs/decision.png" width="24%" alt="Evicted or unsaid: correct decisions per system for three small models" /></a>
 </p>
 
 ## Other things I build
