@@ -25,7 +25,7 @@ What is lost when an image setting is *said* with a few words instead of *set* w
 When a conversation no longer fits in a small model's memory, what should be kept? Four strategies, each with its own blind spot, and two local models that do not always use the facts they are given.
 
 **[Does it know it forgot?](https://github.com/1rh7/knows-it-forgot)** · [live page](https://1rh7.github.io/knows-it-forgot/)<br/>
-When a fact the answer depends on is deleted, does a small model become less sure? Barely. The two smallest cannot tell; a 4B model can, unless only one fact is missing, which is the usual case.
+When a fact the answer depends on is deleted, does a small model become less sure? The two smallest barely do, and cannot tell that anything is missing. A 4B model can, unless only one fact is missing, which is the usual case.
 
 </td>
 </tr>
