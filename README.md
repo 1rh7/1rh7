@@ -44,21 +44,6 @@
 </tr>
 </table>
 
-<h2 align="center">🧪 Projects in progress</h2>
-
-<table align="center" width="100%">
-<tr>
-<td align="center" width="33%" valign="top"><h3>01</h3><img src="logos/hari.png" width="72" alt="[object Object]" /><br/><br/><b>HARI</b><br/><sub>Product work</sub><br/><br/><sub>🔧 In progress</sub></td>
-<td align="center" width="33%" valign="top"><h3>02</h3><img src="logos/astra.png" width="72" alt="[object Object]" /><br/><br/><b>ASTRA</b><br/><sub>Year 1: physics and maths</sub><br/><br/><sub>🔧 In progress</sub></td>
-<td align="center" width="33%" valign="top"><h3>03</h3><img src="logos/astra.png" width="72" alt="ASTRA logo" /><br/><br/><b>RAG</b><br/><sub>Rust + Python</sub><br/><br/><sub>🔧 In progress</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%" valign="top"><h3>04</h3><h1>❔</h1><br/><b>To be announced</b><br/><sub>New project, coming soon</sub><br/><br/><sub>⏳ Planned</sub></td>
-<td align="center" width="33%" valign="top"><h3>05</h3><h1>❔</h1><br/><b>To be announced</b><br/><sub>New project, coming soon</sub><br/><br/><sub>⏳ Planned</sub></td>
-<td align="center" width="33%" valign="top"><h3>06</h3><h1>❔</h1><br/><b>To be announced</b><br/><sub>New project, coming soon</sub><br/><br/><sub>⏳ Planned</sub></td>
-</tr>
-</table>
-
 ---
 
 <h2 align="center">🤝 Let's talk</h2>
