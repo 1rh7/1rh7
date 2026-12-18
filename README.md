@@ -53,8 +53,15 @@ When a fact the answer depends on is deleted, does a small model become less sur
 
 ## Contact
 
-Open to research positions and collaborations in human-AI interaction.
+<table>
+<tr>
+<td valign="middle">
 
-<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="20" alt="" /> LinkedIn</a>
+**Open to research positions and collaborations in human-AI interaction.**
 
-<p align="right"><img src="logos/outro.gif" width="130" alt="A monkey listening to music" /><br/><sub>Waiting for the experiment to finish.</sub></p>
+<a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="20" alt="" /> Connect on LinkedIn</a>
+
+</td>
+<td width="280" align="center" valign="middle"><img src="logos/outro.gif" width="250" alt="A monkey listening to music" /><br/><sub>Waiting for the experiment to finish.</sub></td>
+</tr>
+</table>
