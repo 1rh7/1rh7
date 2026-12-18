@@ -37,12 +37,13 @@ When a fact the answer depends on is deleted, does a small model become less sur
 <a href="https://1rh7.github.io/knows-it-forgot/"><img src="https://raw.githubusercontent.com/1rh7/knows-it-forgot/main/docs/exit.png" width="32%" alt="Does it know it forgot: how often three small models say they cannot tell" /></a>
 </p>
 
-## Before that
+## Other things I build
 
 | | |
 |---|---|
 | <img src="logos/hari.png" width="16" alt="" /> **HARI** · founder, since 2023 | A SaaS platform for restaurants, designed and built from first sketch to beta: frontend, backend, APIs, data. Student-entrepreneur at Pépite PSL, incubated at Paris Dauphine-PSL. Zero funding, a lot of imagination. |
 | **Devoteam** · applied AI research assignments | Designed a portal connecting Figma to Gemini, working on how people interact with a model inside an interface. Also automated research reports and integrated APIs. |
+| **[Outer Pact](https://github.com/Outer-Pact)** · game project | A multiplayer space-expedition game for PC, in pre-production on Unreal Engine 5. Four players per ship, ten ships per match, forty minutes, and pacts between crews: alliances, and betrayals. *The universe is yours. Trust is not.* |
 | <img src="logos/astra.png" width="14" alt="" /> **ASTRA** · side project | Building a small model focused on astronomy, end to end, to understand what happens below the API. Early, and private until it deserves otherwise. |
 
 ## How I work
