@@ -24,13 +24,17 @@ What is lost when an image setting is *said* with a few words instead of *set* w
 **[Context budget](https://github.com/1rh7/context-budget)** · [live page](https://1rh7.github.io/context-budget/)<br/>
 When a conversation no longer fits in a small model's memory, what should be kept? Four strategies, each with its own blind spot, and two local models that do not always use the facts they are given.
 
+**[Does it know it forgot?](https://github.com/1rh7/knows-it-forgot)** · [live page](https://1rh7.github.io/knows-it-forgot/)<br/>
+When a fact the answer depends on is deleted, does a small model become less sure? Barely. The two smallest cannot tell; a 4B model can, unless only one fact is missing, which is the usual case.
+
 </td>
 </tr>
 </table>
 
 <p align="center">
-<a href="https://1rh7.github.io/words-or-sliders/"><img src="https://raw.githubusercontent.com/1rh7/words-or-sliders/main/docs/results.png" width="49%" alt="Words or sliders: error by number of words" /></a>
-<a href="https://1rh7.github.io/context-budget/"><img src="https://raw.githubusercontent.com/1rh7/context-budget/main/docs/models.png" width="49%" alt="Context budget: accuracy of two small models per memory strategy" /></a>
+<a href="https://1rh7.github.io/words-or-sliders/"><img src="https://raw.githubusercontent.com/1rh7/words-or-sliders/main/docs/results.png" width="32%" alt="Words or sliders: error by number of words" /></a>
+<a href="https://1rh7.github.io/context-budget/"><img src="https://raw.githubusercontent.com/1rh7/context-budget/main/docs/models.png" width="32%" alt="Context budget: accuracy of two small models per memory strategy" /></a>
+<a href="https://1rh7.github.io/knows-it-forgot/"><img src="https://raw.githubusercontent.com/1rh7/knows-it-forgot/main/docs/exit.png" width="32%" alt="Does it know it forgot: how often three small models say they cannot tell" /></a>
 </p>
 
 ## Before that
