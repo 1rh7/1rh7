@@ -19,7 +19,7 @@ Information systems graduate (Université Paris Dauphine-PSL), founder of HARI, 
 Short, measured studies. Each one has a question, a method, numbers anyone can regenerate, and a section on what it does **not** show.
 
 **[Words or sliders?](https://github.com/1rh7/words-or-sliders)** · [live page](https://1rh7.github.io/words-or-sliders/)<br/>
-What is lost when an image setting is *said* with a few words instead of *set* with a slider? Two words are enough for contours and texture. Seven are still not enough for colour.
+What is lost when an image setting is *said* with a few words instead of *set* with a slider? On images I generated, colour needed a slider and contours did not. On real museum images the ranking changed: three of my five results did not hold, and the check is in the repository. What held is the rule that the cost of words follows how much a setting changes the image.
 
 **[Context budget](https://github.com/1rh7/context-budget)** · [live page](https://1rh7.github.io/context-budget/)<br/>
 When a conversation no longer fits in a small model's memory, what should be kept? Four strategies, each with its own blind spot, and two local models that do not always use the facts they are given.
