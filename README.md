@@ -13,7 +13,7 @@ Information systems graduate (Université Paris Dauphine-PSL), founder of HARI, 
 
 <table>
 <tr>
-<td width="200" align="center" valign="middle"><img src="achievements/patrick/image.gif" width="180" alt="Patrick Star looking into a microscope" /><br/><sub>Me, looking at 2 billion parameters.</sub></td>
+<td width="200" align="center" valign="middle"><img src="achievements/patrick/image.gif" width="180" alt="Patrick Star looking into a microscope" /><br/></td>
 <td valign="top">
 
 Short, measured studies. Each one has a question, a method, numbers anyone can regenerate, and a section on what it does **not** show.
