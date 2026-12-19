@@ -25,10 +25,10 @@ What is lost when an image setting is *said* with a few words instead of *set* w
 When a conversation no longer fits in a small model's memory, what should be kept? Four strategies, each with its own blind spot, and two local models that do not always use the facts they are given. Checked on LongMemEval: the blind spots held, my ranking of the strategies did not.
 
 **[Does it know it forgot?](https://github.com/1rh7/knows-it-forgot)** · [live page](https://1rh7.github.io/knows-it-forgot/)<br/>
-When a fact the answer depends on is deleted, does a small model become less sure? The two smallest barely do, and cannot tell that anything is missing. A 4B model can, unless only one fact is missing, which is the usual case.
+When a fact the answer depends on is deleted, does a small model become less sure? The two smallest barely do, and cannot tell that anything is missing. A 4B model can, unless only one fact is missing, which is the usual case. Checked on LongMemEval: one of the two small models did react there, so my conclusion was too general.
 
 **[Evicted or unsaid?](https://github.com/1rh7/evicted-or-unsaid)** · [live page](https://1rh7.github.io/evicted-or-unsaid/) · *in progress*<br/>
-When a fact is missing, was it dropped from the context or never said? Three small models mostly answer anyway. A written record of what was dropped adds 1 to 12 points. Combining it with the model's own token probabilities adds 16 to 35 more, but the system then asks too often, and a plain keyword rule still wins on the smallest model. Not finished: the next step is LongMemEval.
+When a fact is missing, was it dropped from the context or never said? Small models shown a record of what was dropped barely use it. Letting code decide from the model's yes/no probabilities does much better, on my generated task and on LongMemEval (+23 to +39 points). But on LongMemEval a word-overlap rule with no model gets most of that gain. Answers are not scored yet, only decisions.
 
 </td>
 </tr>
