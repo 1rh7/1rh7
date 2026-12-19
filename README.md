@@ -28,7 +28,7 @@ When a conversation no longer fits in a small model's memory, what should be kep
 When a fact the answer depends on is deleted, does a small model become less sure? The two smallest barely do, and cannot tell that anything is missing. A 4B model can, unless only one fact is missing, which is the usual case. Checked on LongMemEval: one of the two small models did react there, so my conclusion was too general.
 
 **[Evicted or unsaid?](https://github.com/1rh7/evicted-or-unsaid)** · [live page](https://1rh7.github.io/evicted-or-unsaid/) · *in progress*<br/>
-When a fact is missing, was it dropped from the context or never said? Small models shown a record of what was dropped barely use it. Letting code decide from the model's yes/no probabilities does much better, on my generated task and on LongMemEval (+23 to +39 points). But on LongMemEval a word-overlap rule with no model gets most of that gain. Answers are not scored yet, only decisions.
+When a fact is missing, was it dropped from the context or never said? Small models shown a record of what was dropped barely use it, and letting code decide takes much better decisions, on my generated task and on LongMemEval. Then I scored the answers: a system that simply searches every time is 6 to 18 points more accurate than the one that decides. A better decision is not a better answer.
 
 </td>
 </tr>
