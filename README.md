@@ -62,11 +62,11 @@ When a fact is missing, was it dropped from the context or never said? Small mod
 <tr>
 <td valign="middle">
 
-**Open to research positions and collaborations in human-AI interaction.**
+**Open to research positions and collaborations.**
 
 <a href="https://fr.linkedin.com/in/ryad-hamzaoui-391751235"><img src="logos/linkedin.png" width="20" alt="" /> Connect on LinkedIn</a>
 
 </td>
-<td width="280" align="center" valign="middle"><img src="logos/outro.gif" width="250" alt="A monkey listening to music" /><br/><sub>Waiting for the experiment to finish.</sub></td>
+<td width="280" align="center" valign="middle"><img src="logos/outro.gif" width="250" alt="A monkey listening to music" /><br/></td>
 </tr>
 </table>
